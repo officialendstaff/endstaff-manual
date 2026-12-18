@@ -1,0 +1,383 @@
+<!doctype html><html lang="ja"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover"><meta name="robots" content="noindex,nofollow"><title>はじめに | 入店マニュアル</title><style>
+:root{--blue:#3565AE;--deep:#294E78;--ice:#EDF5FC;--ink:#414B57;--line:#DFE8F1}
+*{box-sizing:border-box}html{scroll-behavior:smooth;scroll-padding-top:18px}body{margin:0;background:#fff;color:var(--ink);font-family:'Noto Sans JP','Hiragino Kaku Gothic ProN','Yu Gothic',Meiryo,sans-serif;font-size:17px;line-height:1.9;padding-bottom:calc(72px + env(safe-area-inset-bottom))}
+a,button{color:inherit;font:inherit;text-decoration:none}button{border:0;background:none;cursor:pointer}button:disabled{cursor:default}svg{width:20px;height:20px;fill:none;stroke:currentColor;stroke-width:1.7;stroke-linecap:round;stroke-linejoin:round}[hidden]{display:none!important}
+header{background:linear-gradient(125deg,#EDF5FC,#D6E7F8);padding:calc(20px + env(safe-area-inset-top,0px)) 20px 23px}
+.header-inner{max-width:760px;margin:auto}.eyebrow{font-size:12px;letter-spacing:.12em;font-weight:600;color:var(--blue);margin:0 0 5px}
+h1{margin:0;color:var(--deep);font-size:clamp(23px,min(6.3vw,24.759px),31px);line-height:1.45;letter-spacing:.02em}
+.lead{font-size:14px;line-height:1.65;color:#476788;margin:8px 0 0}
+main{max-width:760px;margin:auto;padding:18px 18px 28px}
+.chapter-toc h2{margin:0 0 8px;font-size:15px;color:var(--deep)}.chapter-toc ol{list-style:none;margin:0;padding:0;display:grid;gap:5px}
+.chapter-toc a{display:grid;grid-template-columns:28px 1fr 16px;gap:7px;align-items:center;background:#F2F6FA;border-radius:5px;padding:10px 11px;line-height:1.45;font-size:15px;color:var(--deep);min-height:44px}
+.chapter-toc a span:first-child{color:var(--blue);font-size:14px}.chapter-toc svg{width:15px;height:15px;color:#6686A6}
+article section{padding-top:32px;margin-top:25px;border-top:1px solid var(--line)}article section:first-child{margin-top:24px}article h2{font-size:23px;line-height:1.5;color:var(--deep);margin:0 0 18px;font-weight:700}
+.section-no{display:block;font-size:12px;letter-spacing:.12em;color:var(--blue);font-weight:600;margin-bottom:5px}p{margin:0 0 17px}strong{color:var(--deep);font-weight:700}
+.point{border-left:3px solid #4784C5;background:#F2F7FC;padding:13px 14px;margin:19px 0;color:var(--deep);font-weight:700}
+.equation{background:var(--ice);border-radius:8px;padding:16px 10px;text-align:center;color:var(--deep);font-size:clamp(17px,min(4.8vw,18.864px),23px);font-weight:700;line-height:1.6;margin:17px 0}
+.diagram{margin:20px 0 24px;background:#F2F6FA;border-radius:9px;padding:16px 12px;display:grid;gap:8px}.diagram h3{font-size:16px;color:var(--deep);margin:0 0 3px;text-align:center}
+.steps{display:grid;grid-template-columns:1fr;gap:4px}.step{background:white;border:1px solid #DCE8F4;border-radius:6px;padding:10px;display:flex;gap:10px;align-items:center;color:var(--deep);line-height:1.5}.step svg{width:29px;height:29px;flex:none;color:var(--blue)}.step small{display:block;font-size:14px;color:var(--ink);font-weight:400}.step b{font-size:16px}.operator{text-align:center;color:var(--blue);font-size:22px;font-weight:600;line-height:1}
+.result{background:#3565AE;color:#fff;text-align:center;font-weight:700;padding:10px;border-radius:6px}
+.notice{color:#B94A48;font-weight:700}.example{padding:14px 16px;background:#F6F8FA;border-radius:6px;margin:18px 0}.example p:last-child{margin-bottom:0}
+.reactions,.summary-list{padding:0;list-style:none;margin:18px 0;display:grid;gap:8px}.reactions li,.summary-list li{display:flex;align-items:flex-start;gap:10px;padding:10px 12px;border-bottom:1px solid var(--line);line-height:1.65}.reactions svg,.summary-list svg{flex:none;margin-top:4px;color:var(--blue)}
+.bottom{position:fixed;bottom:0;left:0;right:0;background:white;border-top:1px solid var(--line);z-index:30;padding:4px 10px calc(4px + env(safe-area-inset-bottom,0px))}
+.nav-inner{max-width:900px;margin:auto;display:grid;grid-template-columns:repeat(4,1fr)}.nav-inner a,.nav-inner button{display:flex;flex-direction:column;align-items:center;justify-content:center;gap:3px;min-height:48px;color:var(--blue);font-size:12px;line-height:1.4}.nav-inner button:disabled{color:#9AA9BA}
+#tocToggle{width:100%;padding:0}#tocToggle[aria-expanded="true"]{background:#EDF5FC;border-radius:6px}
+.toc-layer{position:fixed;inset:0 0 var(--toc-footer-height,64px) 0;z-index:20;background:rgba(24,45,72,.34);overflow:hidden}
+.toc-panel{position:absolute;inset:0 auto 0 0;width:min(min(84vw,330.12px),360px);background:#fff;display:flex;flex-direction:column;box-shadow:8px 0 24px rgba(30,58,92,.14);padding-top:env(safe-area-inset-top,0px)}
+.toc-heading{display:flex;align-items:center;justify-content:space-between;padding:10px 16px;background:#EDF5FC;border-bottom:1px solid #DFE8F1;color:#294E78}.toc-heading h2{margin:0;color:#294E78;font-size:17px;font-weight:700}.toc-close{display:grid;place-items:center;width:44px;height:44px;padding:0;color:var(--blue)}.toc-close svg{width:23px;height:23px}
+.toc-items{list-style:none;margin:0;padding:4px 14px 14px;min-height:0;overflow:auto;overscroll-behavior:contain;flex:1}.toc-items .chapter{display:grid;grid-template-columns:24px minmax(0,1fr) 14px;gap:8px;min-height:48px;padding:9px 2px;border-bottom:1px solid #DFE8F1;font-size:14px;line-height:1.4;font-weight:500;color:var(--deep);align-items:center}.toc-items .num{font-size:14px;color:var(--blue)}.toc-items .chapter svg{width:14px;height:14px;color:var(--blue)}.toc-items .chapter[aria-current]{font-weight:700;background:var(--ice)}
+body.drawer-open{overflow:hidden}a:focus-visible,button:focus-visible{outline:2px solid var(--blue);outline-offset:3px}
+
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+
+/* Integrate visual explanations into the related paragraphs. */
+article section:first-child{margin-top:0;padding-top:0;border-top:0}
+article section{padding-top:24px;margin-top:26px}
+article h2{margin-bottom:14px}
+article p{margin-bottom:15px}
+.inline-visual{margin:12px 0 20px;padding:10px 12px 12px;background:#F5F8FC;border-radius:10px}
+.inline-visual>svg{display:block;width:100%;height:auto;max-height:190px;margin:auto;stroke-width:1.7;stroke-linejoin:round;stroke-linecap:round}
+.inline-visual figcaption{text-align:center;color:#294E78;font-size:15px;font-weight:700;line-height:1.5;margin-top:3px}
+#structure .equation{margin-bottom:0}
+#structure .equation+.inline-visual{margin-top:5px}
+#essence .point{margin-bottom:7px}
+#essence .point+.inline-visual{margin-top:0}
+.diagram{margin:12px 0 16px;padding:12px 9px}
+.diagram .steps{grid-template-columns:minmax(0,1fr) auto minmax(0,1fr) auto minmax(0,1fr);gap:3px;align-items:stretch}
+.diagram .steps .step{padding:9px 3px;flex-direction:column;justify-content:flex-start;text-align:center;gap:5px}
+.diagram .steps .step b{font-size:clamp(12px,min(3.5vw,13.755px),16px)}
+.diagram .steps .step small{font-size:clamp(10px,min(3vw,11.79px),13px);line-height:1.4}
+.diagram .steps .operator{align-self:center;font-size:17px}
+#satisfaction .steps .operator{font-size:0}
+#satisfaction .steps .operator::after{content:"→";font-size:17px}
+.reactions{grid-template-columns:repeat(2,minmax(0,1fr));gap:8px}
+.reactions li{border:0;border-radius:8px;background:#F2F6FA;flex-direction:column;align-items:center;text-align:center;padding:12px 8px;font-size:15px}
+.reactions svg{width:34px;height:34px;margin:0}
+@media(max-width:340px){.reactions{grid-template-columns:1fr 1fr}.reactions li{font-size:13px}}
+
+
+/* Prevent horizontal overflow; retain vertical reading on chapter pages. */
+html,body{width:100%;max-width:100%;overflow-x:hidden;overscroll-behavior-x:none}
+header,main,article,article section,.header-inner,.title,.diagram,.inline-visual,.steps,.step,.equation,.point,.example,.reactions,.summary-list,.nav-inner,#contents,.chapters,.chapter{min-width:0;max-width:100%}
+main,article,article section{overflow-wrap:anywhere}
+img,video,canvas,iframe{max-width:100%;height:auto}
+.inline-visual>svg,.diagram>svg{max-width:100%;height:auto}
+.step>div,.chapter>span,.chapter>a,.reactions li>span,.summary-list li>span{min-width:0;overflow-wrap:anywhere}
+.bottom,.toc-layer,.toc-panel{max-width:100%}
+@supports(overflow:clip){html,body{overflow-x:clip}}
+html{overflow-y:auto}body{overflow-y:visible}body.drawer-open{overflow-y:hidden}.diagram .steps{grid-template-columns:minmax(0,1fr) auto minmax(0,1fr) auto minmax(0,1fr)}
+
+
+.intro-visual{margin:16px 0 21px;padding:14px 10px;background:#F2F6FA;border-radius:9px;min-width:0}
+.intro-flow{display:grid;grid-template-columns:minmax(0,1fr) auto minmax(0,1fr) auto minmax(0,1fr);gap:4px;align-items:stretch}
+.intro-unit{display:flex;flex-direction:column;align-items:center;text-align:center;background:#fff;border:1px solid #DCE8F4;border-radius:7px;min-width:0;padding:9px 4px;gap:6px;color:#294E78;line-height:1.45}
+.intro-unit b{font-size:14px}.intro-unit small{font-size:12px;overflow-wrap:anywhere}.intro-icon{border-radius:50%;background:#DCEBFA;display:grid;place-items:center;width:40px;height:40px;font-size:24px;font-weight:700;color:#3565AE}
+.intro-op{align-self:center;color:#3565AE;font-size:17px;font-weight:700}
+.intro-visual figcaption{text-align:center;font-size:14px;color:#294E78;line-height:1.65;margin-top:10px;font-weight:600}
+.intro-pair{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:8px;margin:15px 0}.intro-pair>div,.intro-cases>div{padding:12px;background:#F2F6FA;border-radius:8px;min-width:0}.intro-pair b,.intro-cases b{color:#294E78}.intro-pair p,.intro-cases p{margin:7px 0 0;font-size:15px;line-height:1.7}
+.intro-cases{display:grid;gap:10px;margin:18px 0}.intro-cases h3,.intro-subhead{font-size:18px;line-height:1.5;color:#294E78;margin:6px 0 8px}.intro-tag{font-size:12px;color:#3565AE;font-weight:700}.intro-questions{border-left:3px solid #7CA5CD;background:white;padding:8px 10px;font-weight:600;color:#294E78;font-size:15px;line-height:1.8;margin-top:9px}
+.intro-purpose{display:grid;gap:6px;margin:16px 0}.intro-purpose>div{display:grid;grid-template-columns:minmax(0,1fr) 20px minmax(0,1.3fr);gap:4px;align-items:center;padding:10px;background:#EDF5FC;border-radius:6px;font-size:15px;line-height:1.5}.intro-purpose b,.intro-purpose span:nth-child(2){color:#3565AE}
+.intro-ratio{display:grid;grid-template-columns:100px minmax(0,1fr);gap:12px;align-items:center}.intro-donut{width:100%;aspect-ratio:1;border-radius:50%;background:conic-gradient(#3565AE 0 90%,#B6CBE0 90% 100%);position:relative}.intro-donut::after{content:"";position:absolute;inset:28%;border-radius:50%;background:#F2F6FA}.intro-ratio b,.intro-ratio small{display:block;color:#294E78;font-size:14px;line-height:1.5}.intro-ratio small{font-weight:400;font-size:12px;margin-bottom:7px}
+.toc-items .chapter:has(a){position:relative}.toc-items .chapter a::after{content:"";position:absolute;inset:0}
+.scene-figure{margin:16px 0 20px;padding:0;min-width:0}.scene-figure>svg{width:100%;height:auto;display:block;max-width:440px;margin:auto;stroke:inherit}.scene-figure figcaption{font-size:14px;line-height:1.65;color:#294E78;font-weight:600;text-align:center;margin:6px 0 0}.intro-cases .case-icon{width:56px;height:56px;float:right;margin:0 0 5px 12px}.intro-cases>div{display:flow-root}.intro-purpose{margin-top:10px}
+/* Common Japanese wrapping rules */
+html,body{max-width:100%;overscroll-behavior-x:none}
+article p{word-break:normal;overflow-wrap:anywhere;line-break:strict}
+h1,article h2,article h3,.point,.equation{text-wrap:balance;word-break:normal;line-break:strict;overflow-wrap:anywhere}
+h1 .phrase,article h2 .phrase,.equation .phrase{display:inline-block;max-width:100%;white-space:normal}
+.toc-items .chapter{position:relative}.toc-items .chapter a::after{content:"";position:absolute;inset:0}
+
+
+/* Native Canva text, with original colors and emphasis */
+.source-page{margin:26px 0 0;padding-top:22px;border-top:1px solid var(--line)}
+.source-page:first-child{margin-top:0;padding-top:0;border-top:0}
+.source-text p{font-size:17px;line-height:1.9;margin:0 0 17px;word-break:normal;line-break:strict;overflow-wrap:anywhere}
+.source-text .source-red{color:#C63E3E}.source-text .source-blue{color:#004AAD}.source-text .source-brown{color:#896D49}
+.source-text strong{font-weight:700}.source-text span{color:inherit}
+.source-text span.source-red{color:#C63E3E}.source-text span.source-blue{color:#004AAD}
+.source-page h2{font-size:22px;text-wrap:balance;line-height:1.45}
+.source-diagrams{margin-top:24px}.source-diagrams h2{font-size:19px}
+
+/* Original diagram text: editable, responsive, no abridgment. */ .original-diagram{border-top:1px solid var(--line);margin:28px 0 0;padding:22px 0 0;min-width:0}.original-diagram h2{font-size:22px;line-height:1.5;text-wrap:balance;margin:0 0 16px}.original-card{padding:13px 14px;background:#F2F6FA;border-radius:8px;margin:9px 0;min-width:0;overflow-wrap:anywhere}.original-card h3,.original-diagram h3{color:#294E78;font-size:17px;line-height:1.5;text-wrap:balance;margin:0 0 9px}.original-card p{font-size:15px;line-height:1.75;margin:0 0 7px}.original-card p:last-child{margin-bottom:0}.original-card.negative{border-top:3px solid #B94A48}.original-card.positive{border-top:3px solid #3565AE}.original-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:8px}.original-grid .original-card{margin:0}.original-flow{display:flex;flex-wrap:wrap;align-items:center;justify-content:center;gap:4px}.original-flow .original-card{flex:1 1 110px;margin:0;text-align:center}.original-op{font-weight:700;color:#3565AE}.original-diagram .point{margin:13px 0}.original-diagram p{word-break:normal;line-break:strict}.source-text p{line-height:1.9}.source-text strong.source-red{color:#C63E3E}.source-text strong.source-blue{color:#004AAD}@media(max-width:360px){.original-grid{grid-template-columns:1fr}}
+
+/* INTRODUCTION: source-first, inline illustrations, mobile reading */
+article .source-page{max-width:100%;margin:30px 0 0;padding-top:24px}
+article .source-page:first-child{margin-top:0;padding-top:0}
+.source-page h2{font-size:clamp(20px,min(5.4vw,21.222px),25px);letter-spacing:.025em;margin:0 0 22px}
+.source-text p{font-size:clamp(15px,min(4.25vw,16.7025px),17px);line-height:1.95;margin:0 0 20px;overflow-wrap:break-word;word-break:normal;line-break:strict}
+.source-text p:first-child{margin-top:0}
+.source-text .scene-figure,.source-text .intro-visual,.original-diagram .scene-figure{margin:12px 0 24px}
+.source-text .scene-figure>svg,.original-diagram .scene-figure>svg{width:100%;max-width:460px;height:auto}
+.source-text .scene-figure figcaption,.original-diagram .scene-figure figcaption{font-size:13px;line-height:1.65;font-weight:500}
+.source-text .source-example{margin:0 0 10px;padding:14px 15px;background:#F3F7FC;border-left:3px solid #3565AE;border-radius:0 8px 8px 0}
+.source-example strong:first-child{display:block;margin-bottom:5px}
+.original-diagram{margin-top:34px;padding-top:26px}
+.original-diagram>h3{margin-top:24px}
+.original-card{padding:15px 14px}
+.original-card p{font-size:15px;line-height:1.85}
+.original-flow{display:grid;grid-template-columns:minmax(0,1fr);gap:7px}
+.original-flow>.original-op{text-align:center;line-height:1.15;transform:rotate(90deg)}
+.original-flow .original-card{text-align:left;padding:13px 14px}
+.original-grid{grid-template-columns:minmax(0,1fr)}
+.original-diagram .point{line-height:1.7;font-size:16px}
+
+@media(max-width:360px){main{padding-left:14px;padding-right:14px}.intro-ratio{grid-template-columns:78px minmax(0,1fr);gap:10px}.source-text .source-example{padding:12px 10px}}
+
+/* Introduction revision: blank illustration slots, readable Japanese lines, restrained emphasis. */
+.source-text p,.original-diagram p,.original-card p,.source-page h2,.original-diagram h2,.original-diagram h3{text-align:left;overflow-wrap:break-word;word-break:normal;line-break:strict}
+.source-text p{line-height:1.95;margin-bottom:23px;font-size:clamp(15px,min(4.25vw,16.7025px),17px)}
+.source-text p.key-statement{font-size:clamp(19px,min(5.5vw,21.615px),25px);text-align:center;line-height:1.7;font-weight:700;margin:30px 0;text-wrap:balance}
+.quote-lines{display:block;margin:13px 0;font-size:clamp(16px,min(4.65vw,18.2745px),21px);font-weight:700;line-height:1.85;color:var(--deep);text-align:left}
+.quote-lines>span{display:block;white-space:normal;max-width:100%}
+.illustration-slot{margin:24px 0 30px;min-width:0}
+.illustration-space{min-height:clamp(155px,min(46vw,180.78px),250px);border:1px dashed #B9C8D9;background:#FAFCFE;border-radius:8px;padding:24px 16px;display:flex;flex-direction:column;justify-content:center;align-items:center;text-align:center;gap:9px;min-width:0}
+.illustration-space .slot-label{font-size:11px;letter-spacing:.1em;color:#8295AA;font-weight:700}
+.illustration-space p,.source-text .illustration-space p,.original-diagram .illustration-space p{font-size:13px;line-height:1.65;color:#667C93;text-align:center;margin:0;max-width:29em}
+.illustration-slot figcaption{text-align:left;color:#294E78;font-size:13px;line-height:1.65;margin:8px 0 0}
+.intro-ratio{grid-template-columns:minmax(0,1fr);gap:16px}
+.intro-ratio>div:last-child{text-align:left}
+.original-diagram .point{text-align:center;font-size:clamp(17px,min(4.8vw,18.864px),22px);line-height:1.65;text-wrap:balance}
+.source-example strong:first-child{display:block;line-height:1.6}
+@media(max-width:360px){.intro-ratio{grid-template-columns:minmax(0,1fr)}.quote-lines{font-size:15px}.illustration-space{padding:16px 12px}}
+.source-text .question-line{display:flex;justify-content:center;align-items:baseline;flex-wrap:wrap;gap:0 clamp(4px,min(1.8vw,7.074px),16px);margin:14px 0 0;text-align:center;font-weight:700}.source-text .question-line>span{white-space:nowrap}
+/* Consistent introduction reading rhythm: left-aligned prose and isolated emphasis. */
+.source-text p.key-statement{font-size:inherit;text-align:left;font-weight:400;margin:0 0 24px}
+.source-text .focus-line,.source-text .question-line{font-size:clamp(17px,min(4.8vw,18.864px),22px);font-weight:700;line-height:1.65;margin:12px 0 15px;text-align:center;text-wrap:balance}
+.source-text .focus-line{display:block}
+.source-text .question-line{gap:0 clamp(3px,min(1.4vw,5.502px),12px);font-size:clamp(15px,min(4.4vw,17.292px),22px)}
+.source-text .quote-lines{margin:14px 0 16px;text-align:center;font-size:clamp(16px,min(4.6vw,18.078px),21px);line-height:1.8}
+.source-text .source-example strong:first-child{margin-bottom:9px;text-align:left}
+.source-text .source-example strong:first-child+br{display:none}
+.source-text .source-example{margin-bottom:15px}
+.original-diagram>p:not(.point){font-size:clamp(15px,min(4.25vw,16.7025px),17px);line-height:1.95;margin:0 0 20px}
+.original-diagram .point{font-weight:700;margin:24px 0 18px;line-height:1.7}
+.original-card p.card-focus{text-align:center;font-weight:700;color:#004AAD;font-size:clamp(16px,min(4.5vw,17.685px),19px);margin:14px 0}
+.original-flow .original-card h3{text-align:center;font-size:clamp(17px,min(4.7vw,18.471px),21px);margin-bottom:12px}
+.original-card p{overflow-wrap:break-word;word-break:normal}
+.source-text .focus-line>span,.source-text .focus-line>strong{max-width:100%}
+
+/* Book-like chapter transitions; no change to layout or content. */
+@view-transition{navigation:auto}
+::view-transition-group(root){animation-duration:460ms;animation-timing-function:cubic-bezier(.3,.05,.2,1)}
+::view-transition-image-pair(root){isolation:isolate;overflow:hidden;perspective:1400px}
+::view-transition-old(root){z-index:2;mix-blend-mode:normal;transform-origin:left center;backface-visibility:hidden;animation:manualBookTurn 460ms cubic-bezier(.3,.05,.2,1) both}
+::view-transition-new(root){z-index:1;mix-blend-mode:normal;animation:manualBookReveal 460ms ease-out both}
+html[data-book-direction="back"]::view-transition-old(root){transform-origin:right center;animation-name:manualBookTurnBack}
+@keyframes manualBookTurn{0%{transform:perspective(1600px) rotateY(0);filter:brightness(1);opacity:1}65%{filter:brightness(.84);opacity:1}100%{transform:perspective(1600px) rotateY(-90deg);filter:brightness(.68);opacity:0}}
+@keyframes manualBookTurnBack{0%{transform:perspective(1600px) rotateY(0);filter:brightness(1);opacity:1}65%{filter:brightness(.84);opacity:1}100%{transform:perspective(1600px) rotateY(90deg);filter:brightness(.68);opacity:0}}
+@keyframes manualBookReveal{0%{filter:brightness(.91)}100%{filter:brightness(1)}}
+.manual-book-press{animation:manualBookPress 95ms ease-out both!important}
+@keyframes manualBookPress{0%{transform:scale(1)}100%{transform:scale(.975);background-color:#DCE9F6;opacity:1}}
+.manual-book-sheet{position:fixed;inset:0;z-index:2147483647;pointer-events:none;overflow:hidden;perspective:1400px}
+.manual-book-sheet::after{content:"";position:absolute;inset:0;background:linear-gradient(90deg,#c3d5e5 0%,#edf5fc 9%,#fff 34%,#f7fafc 100%);box-shadow:12px 0 28px #294e7840;transform-origin:right center;animation:manualBookFallback 460ms cubic-bezier(.3,.05,.2,1) both}
+.manual-book-sheet[data-direction="back"]::after{transform-origin:left center;animation-name:manualBookFallbackBack;background:linear-gradient(270deg,#c3d5e5,#edf5fc 9%,#fff 34%,#f7fafc)}
+@keyframes manualBookFallback{from{transform:rotateY(90deg)}to{transform:rotateY(0)}}
+@keyframes manualBookFallbackBack{from{transform:rotateY(-90deg)}to{transform:rotateY(0)}}
+@media(prefers-reduced-motion:reduce){@view-transition{navigation:none}.manual-book-press,.manual-book-sheet::after{animation:none!important}::view-transition-old(root),::view-transition-new(root){animation:none!important}}
+
+/* Editorial reading design: book-inspired headings, clear modern Japanese body text. */
+:root{--reading-serif:"Noto Serif JP","Yu Mincho","YuMincho","Hiragino Mincho ProN","Hiragino Mincho Pro","MS PMincho",serif;--reading-sans:"Noto Sans JP","Hiragino Kaku Gothic ProN","Yu Gothic","Meiryo",sans-serif;--reading-ink:#303945}
+header{padding:calc(24px + env(safe-area-inset-top,0px)) 0 25px}
+.header-inner{width:min(100%,740px);padding:0 clamp(20px,min(5.8vw,22.794px),36px)}
+.header-inner .eyebrow{font-family:var(--reading-sans);font-size:11px;font-weight:600;letter-spacing:.19em;margin-bottom:9px}
+.header-inner h1{font-family:var(--reading-serif);font-size:clamp(30px,min(8vw,31.44px),42px);font-weight:700;letter-spacing:.055em;line-height:1.3}
+.header-inner .lead{font-size:13px;font-weight:500;letter-spacing:.035em;margin-top:9px}
+main{max-width:740px;padding:29px clamp(20px,min(5.8vw,22.794px),36px) 40px}
+article{font-family:var(--reading-sans);color:var(--reading-ink);font-size:clamp(15px,min(4.15vw,16.3095px),17px);font-weight:400;letter-spacing:.025em;line-height:1.95;font-feature-settings:"palt" 0}
+article .source-page,article .original-diagram{margin-top:48px;padding-top:30px;border-top:1px solid #DCE6EF}
+article .source-page:first-child{margin-top:0;padding-top:0;border-top:0}
+article .source-page h2,article .original-diagram h2{font-family:var(--reading-serif);font-size:clamp(22px,min(6vw,23.58px),30px);font-weight:700;letter-spacing:.035em;line-height:1.55;text-align:left;text-wrap:balance;margin:0 0 27px}
+article .source-page h2::after,article .original-diagram h2::after{content:"";display:block;width:38px;height:3px;background:var(--blue);margin:15px 0 0}
+.source-text>p,.original-diagram>p:not(.point){font-family:var(--reading-sans);font-size:clamp(15px,min(4.15vw,16.3095px),17px);font-weight:400;line-height:2.05;letter-spacing:.025em;margin:0 0 25px;color:var(--reading-ink);text-align:left}
+.source-text>p strong:not(.focus-line):not(.question-line){font-weight:700}
+.source-text .source-blue,.source-text strong.source-blue{color:#28558D}
+.source-text .source-red,.source-text strong.source-red{color:#A83E42}
+.source-text .focus-line,.source-text .question-line{font-size:clamp(19px,min(5.35vw,21.0255px),27px);font-weight:700;line-height:1.65;letter-spacing:.035em;margin:19px 0 23px;text-align:center;text-wrap:balance}
+.source-text .focus-line>span:not(:has(strong)){font-size:.78em;font-weight:500}
+.source-text .focus-line>strong{font-size:1.08em;font-weight:700}
+.source-text .key-statement{margin:12px 0 31px}
+.source-text .key-statement:first-child .focus-line{font-family:var(--reading-serif);margin:30px 0 35px;font-size:clamp(22px,min(6.3vw,24.759px),32px);line-height:1.65}
+.source-text .key-statement:first-child .focus-line>span:first-child,.source-text .key-statement:first-child .focus-line>span:last-child{display:block;font-size:.67em;font-weight:500;line-height:1.6}
+.source-text .key-statement:first-child .focus-line>span:nth-child(3){font-size:.62em;margin-inline:.1em}
+.source-text .key-statement:first-child .focus-line>strong{font-size:1em;display:inline-block;white-space:nowrap}
+.source-text .question-line{font-family:var(--reading-serif);display:flex;justify-content:center;gap:clamp(3px,min(1.35vw,5.3055px),12px);font-size:clamp(15px,min(4.5vw,17.685px),24px);margin:25px 0 23px;letter-spacing:0;line-height:1.6}
+.source-text .quote-lines{font-family:var(--reading-serif);font-size:clamp(17px,min(5vw,19.65px),23px);font-weight:700;line-height:1.8;margin:22px 0;text-align:center;color:#294E78}
+.source-text .source-example{background:#F5F8FB;border:0;border-left:2px solid #83A8CC;border-radius:0;padding:17px 14px;margin:0 0 13px;line-height:1.9}
+.source-text .source-example strong:first-child{font-size:clamp(16px,min(4.5vw,17.685px),19px);line-height:1.6;letter-spacing:.025em;margin-bottom:10px}
+.source-text .illustration-slot,.source-text .intro-visual,.original-diagram .illustration-slot{margin:24px 0 34px}
+.illustration-slot figcaption,.intro-visual figcaption{font-size:12px;line-height:1.75;color:#64768A;font-weight:500}
+article .original-diagram>h3{font-family:var(--reading-serif);font-size:clamp(19px,min(5.3vw,20.829px),24px);font-weight:700;line-height:1.55;letter-spacing:.035em;margin:33px 0 15px;color:#294E78}
+.original-card{background:#F5F8FB;border-radius:4px;padding:17px 15px;margin:11px 0}
+.original-card h3{font-size:clamp(17px,min(4.8vw,18.864px),20px);line-height:1.65;text-align:left;letter-spacing:.015em}
+.original-card p{font-size:clamp(14px,min(3.95vw,15.5235px),16px);line-height:1.85;letter-spacing:.02em}
+.original-diagram .point,.original-card p.card-focus{font-size:clamp(18px,min(5.1vw,20.043px),25px);line-height:1.7;font-weight:700;color:#28558D;text-align:center;margin:26px 0;padding:0;background:transparent;border:0;text-wrap:balance}
+.original-flow .original-card h3{font-family:var(--reading-serif);font-size:clamp(19px,min(5.5vw,21.615px),24px);text-align:center}
+@media(max-width:360px){main,.header-inner{padding-left:16px;padding-right:16px}.source-text .key-statement:first-child .focus-line{font-size:clamp(19px,min(6.15vw,24.1695px),22px)}.source-text .question-line{font-size:15px;gap:2px}}
+
+/* Editorial rhythm below the first illustration: individual emphasis, open page layout. */
+:is(.source-page[data-original-page="3"] .source-text>figure:first-of-type~p,.source-page[data-original-page="4"] .source-text>p){margin:0 0 23px}
+:is(.source-page[data-original-page="3"] .source-text>figure:first-of-type~p,.source-page[data-original-page="4"] .source-text>p) .focus-line:not(.editorial-key):not(.editorial-question):not(.editorial-finale){display:inline;font-family:inherit;font-size:inherit;line-height:inherit;letter-spacing:inherit;font-weight:inherit;margin:0;text-align:inherit;text-wrap:wrap}
+:is(.source-page[data-original-page="3"] .source-text>figure:first-of-type~p,.source-page[data-original-page="4"] .source-text>p) .focus-line:not(.editorial-key):not(.editorial-question):not(.editorial-finale)>span{display:inline;font-size:inherit;font-weight:inherit;white-space:normal}
+:is(.source-page[data-original-page="3"] .source-text>figure:first-of-type~p,.source-page[data-original-page="4"] .source-text>p) .focus-line:not(.editorial-key):not(.editorial-question):not(.editorial-finale)>strong{font-size:inherit;display:inline;white-space:normal}
+:is(.source-page[data-original-page="3"] .source-text>figure:first-of-type~p,.source-page[data-original-page="4"] .source-text>p) strong:not(.editorial-key):not(.editorial-finale):not(.source-example>strong:first-child){color:var(--reading-ink);font-weight:700}
+:is(.source-page[data-original-page="3"] .source-text>figure:first-of-type~p,.source-page[data-original-page="4"] .source-text>p) .editorial-key{display:block;font-family:var(--reading-serif);font-size:clamp(21px,min(5.9vw,23.187px),29px);line-height:1.65;letter-spacing:.035em;font-weight:700;margin:21px 0 23px;text-align:center}
+.source-text .editorial-key.source-red{color:#A83E42}
+.source-text .editorial-key.source-blue{color:#28558D}
+.source-text .editorial-question{display:block;font-family:var(--reading-serif);font-size:clamp(20px,min(5.5vw,21.615px),28px);line-height:1.65;text-align:center;margin:33px 0 30px}
+.source-text .editorial-question>span{font-size:.8em;font-weight:500}
+.source-text .editorial-question>strong{font-size:1.15em;color:#28558D!important}
+.source-text .editorial-finale{display:block;font-family:var(--reading-serif);font-size:clamp(21px,min(5.8vw,22.794px),29px);font-weight:700;color:#28558D;text-align:center;line-height:1.65;margin:23px 0}
+.source-page[data-original-page="3"] .source-text>figure:first-of-type~p .quote-lines{font-family:var(--reading-sans);font-size:clamp(15px,min(4.2vw,16.506px),17px);font-weight:600;text-align:left;line-height:1.95;color:var(--reading-ink);border-left:2px solid #B7C9DA;padding:3px 0 3px 15px;margin:14px 0 17px;letter-spacing:.02em}
+.source-page[data-original-page="3"] .source-text>figure:first-of-type~p.source-example{background:transparent;border:0;border-top:1px solid #DCE6EF;border-radius:0;padding:18px 0 0;margin:0 0 24px}
+.source-page[data-original-page="3"] .source-text>figure:first-of-type~p.source-example>strong:first-child{font-family:var(--reading-serif);font-size:clamp(17px,min(4.8vw,18.864px),21px);font-weight:700;color:#294E78;line-height:1.65;margin-bottom:12px}
+.source-page[data-original-page="3"] .source-text>figure:first-of-type~p.source-example>span{display:block;white-space:normal}
+.source-page[data-original-page="3"] .source-text>figure:first-of-type~p.source-example>span+br{display:none}
+.source-page[data-original-page="4"] .intro-visual{background:transparent;padding:0;border-radius:0}
+.source-page[data-original-page="4"] .intro-ratio>div:last-child{border-top:1px solid #DCE6EF;padding-top:15px}
+.source-page[data-original-page="4"] .intro-ratio b{font-size:clamp(17px,min(4.6vw,18.078px),21px);margin:0 0 5px;line-height:1.65}
+.source-page[data-original-page="4"] .intro-ratio small{font-size:14px;line-height:1.8;margin-bottom:16px;color:var(--reading-ink)}
+article .original-diagram>h3{padding-top:19px;border-top:1px solid #DCE6EF;margin:34px 0 13px}
+article .original-diagram>.original-card:not(.negative){background:transparent;border:0;border-bottom:1px solid #E5EDF4;border-radius:0;padding:15px 0 19px;margin:0}
+article .original-diagram>.original-card h3{font-family:var(--reading-serif);font-size:clamp(18px,min(5vw,19.65px),23px);line-height:1.65;margin-bottom:11px}
+article .original-diagram .original-card p{font-size:clamp(14px,min(4vw,15.72px),16px);line-height:1.95;margin-bottom:8px;color:var(--reading-ink)}
+article .original-diagram .original-card p.card-focus{font-family:var(--reading-sans);font-size:clamp(15px,min(4.3vw,16.899px),18px);font-weight:700;color:#294E78;text-align:left;line-height:1.8;margin:13px 0}
+article .original-diagram>.point:not(.editorial-equation){font-family:var(--reading-sans);font-size:clamp(16px,min(4.6vw,18.078px),20px);font-weight:700;color:#294E78;text-align:left;line-height:1.85;margin:20px 0}
+article .original-diagram>.editorial-equation{font-family:var(--reading-serif);font-size:clamp(21px,min(5.7vw,22.401px),28px);font-weight:700;text-align:center;line-height:1.7;color:#28558D;margin:32px 0;padding:19px 0;border-top:1px solid #DCE6EF;border-bottom:1px solid #DCE6EF}
+article .original-diagram .original-grid{grid-template-columns:repeat(2,minmax(0,1fr));gap:16px;margin:21px 0}
+article .original-diagram .original-grid>.original-card{background:transparent;border-radius:0;border-top:2px solid #9AB7D1;padding:12px 0 5px}
+article .original-diagram .original-grid>.original-card h3{font-size:clamp(16px,min(4.5vw,17.685px),20px);line-height:1.65}
+article .original-diagram .original-card.negative{background:transparent;border:0;border-left:2px solid #C78D8D;border-radius:0;padding:8px 0 8px 14px;margin:20px 0}
+article .original-diagram .original-flow{display:grid;grid-template-columns:minmax(0,1fr);gap:0;margin:14px 0 26px}
+article .original-diagram .original-flow>.original-card{background:transparent;border:0;border-radius:0;padding:10px 0;text-align:left;margin:0}
+article .original-diagram .original-flow>.original-card h3{text-align:left;color:#28558D;font-family:var(--reading-serif);font-size:clamp(20px,min(5.7vw,22.401px),27px);margin:0 0 7px}
+article .original-diagram .original-flow>.original-op{display:block;transform:rotate(90deg);text-align:center;line-height:1.2;font-size:15px;color:#9CB2C7;margin:4px 0}
+
+@media(max-width:350px){article .original-diagram .original-grid{gap:10px}}
+
+.source-page[data-original-page="3"] .source-text>p.key-statement>strong.editorial-question-two-lines{display:block;font-family:var(--reading-serif);font-size:clamp(20px,min(5.5vw,21.615px),28px);font-weight:700;line-height:1.65;text-align:center;color:#28558D;margin:33px 0 30px}
+
+/* Keep the three short example headings on one line on standard phone widths. */
+.source-page[data-original-page="3"] .source-text>figure:first-of-type~p.source-example>strong.example-question:first-child{display:block;font-size:clamp(14px,min(4.35vw,17.0955px),19px);line-height:1.65;letter-spacing:0;white-space:normal;overflow-wrap:normal;word-break:normal;margin-bottom:12px}
+@media(max-width:360px){.source-page[data-original-page="3"] .source-text>figure:first-of-type~p.source-example>strong.example-question:first-child{font-size:clamp(12px,min(4.2vw,16.506px),15px)}}
+
+/* Opening statement: three explicit lines, shared key-text scale with mobile fit. */
+.source-text .key-statement:first-child .opening-statement{display:block;font-family:var(--reading-serif);font-size:var(--type-key,clamp(21px,min(5.8vw,22.794px),29px));font-weight:700;line-height:1.65;letter-spacing:0;text-align:center;margin:30px 0 35px;container-type:inline-size}
+.source-text .key-statement:first-child .opening-statement>span,.source-text .key-statement:first-child .opening-statement>span:first-child,.source-text .key-statement:first-child .opening-statement>span:last-child{display:block;font-size:1em;font-weight:700;line-height:1.65;margin:0}
+.source-text .key-statement:first-child .opening-statement>span:nth-child(2){font-size:min(1em,6.1cqi);white-space:nowrap;letter-spacing:0}
+.source-text .key-statement:first-child .opening-statement>span>strong{font-size:inherit;font-weight:700}
+</style><link rel="stylesheet" href="../manual-typography.css?v=9a969ed85e"><style id="manual-phone-canvas">html{background:#E8EDF3;-webkit-text-size-adjust:100%;text-size-adjust:100%}html body{width:100%;max-width:393px;margin:0 auto;min-height:100vh;background:#fff}body>main,body>header .header-inner{width:100%;max-width:393px}body>.bottom,body>.toc-layer{left:0;right:0;width:100%;max-width:393px;margin-inline:auto}body>.toc-layer .toc-panel{width:min(84vw,330.12px)}
+/* Normal reading text: use the entire content box, including in WebKit. */
+body>main>article,body>main>article>.source-page,body>main>article>.source-page>.source-text{width:100%;min-width:0;max-width:100%;box-sizing:border-box}
+body>main>article .source-text>p:not(.key-statement):not(.source-example),body>main>article .original-diagram>p:not(.point):not(.editorial-center),body>main>article section>p:not(.point):not(.equation):not(.key-statement){box-sizing:border-box;width:100%;max-width:100%;min-width:0;text-align:left;white-space:normal!important;text-wrap:wrap!important;text-wrap-mode:wrap!important;text-wrap-style:auto!important;word-break:normal;line-break:normal;overflow-wrap:break-word}
+body>main>article .source-text>p:not(.key-statement):not(.source-example)>span:not([class]),body>main>article .source-text>p:not(.key-statement)>strong.focus-line:not(.editorial-key):not(.editorial-finale):not(.editorial-question){text-wrap:wrap!important;text-wrap-style:auto!important;white-space:normal}
+</style><script>(()=>{try{const x=JSON.parse(sessionStorage.getItem('manual-book-direction')||'null');sessionStorage.removeItem('manual-book-direction');if(x&&x.path===location.pathname&&Date.now()-x.at<15000)document.documentElement.dataset.bookDirection=x.direction}catch(e){}})();</script><style id="reading-number-inline">body main article .original-diagram .reading-problem>h3{display:flex;align-items:baseline;gap:.65em;letter-spacing:0;font-size:clamp(15px,4.4vw,17px)}body main article .original-diagram .reading-problem>h3>.reading-number{display:inline;flex:none;margin:0;font-size:inherit}</style><style id="manual-illustration-blue-frame">.manual-blue-frame{position:relative;display:block;width:100%;overflow:hidden;border-radius:8px;background:#fff;isolation:isolate}.manual-blue-frame::after{content:"";position:absolute;inset:0;border:1px solid #287fce;border-radius:inherit;pointer-events:none;z-index:1;box-sizing:border-box}.manual-blue-frame>img{position:absolute;display:block;max-width:none!important;height:auto!important;margin:0!important;border:0!important;border-radius:0!important}.manual-blue-frame--comparison{aspect-ratio:1080 / 470}.manual-blue-frame--comparison>img{width:101.851852%!important;left:-.925926%;top:0}.manual-blue-frame--staff{aspect-ratio:1734 / 744}.manual-blue-frame--staff>img{width:102.306805%!important;left:-1.153403%;top:-16.129032%;transform:none!important}</style><style id="manual-summary-style">
+body main article section.original-diagram[data-source-diagram-page="5"]{border-top:0;margin-top:46px;padding-top:0}
+.summary-boundary{margin:0 0 30px;text-align:center}
+.summary-kicker{display:flex;gap:14px;align-items:center;justify-content:center;color:#536F8C;font-size:11px;letter-spacing:.18em;font-weight:500;line-height:1.5}
+.summary-kicker::before,.summary-kicker::after{content:"";height:1px;flex:1;background:#9EB0C1}
+body main article .summary-boundary h2{font-family:var(--reading-serif);color:#244563;font-size:clamp(22px,5.7vw,28px);line-height:1.6;text-align:center;margin:13px 0 0;padding:0;border:0}
+body main article .summary-boundary h2::after,body main article .summary-boundary h2::before{display:none}
+.summary-figure{margin:0 0 20px}
+.summary-figure img{display:block;width:100%;height:auto;margin:0;border:0;border-radius:0}
+.summary-note p{font-size:clamp(15px,4.25vw,17px);line-height:1.95;margin:0 0 17px}
+body main article .summary-note p.summary-focus{font-family:var(--reading-serif);font-size:clamp(18px,5vw,23px);color:#244563;font-weight:700;text-align:center;margin:24px 0 30px;line-height:1.75}
+.summary-first{border-bottom:1px solid #DCE6EF;padding-bottom:16px;margin-bottom:10px}
+#summary-first-fallback>.original-card.reading-problem{background:transparent;border:0;border-bottom:1px solid #E5EDF4;border-radius:0;padding:15px 0 19px;margin:0}
+#summary-first-fallback>h3{padding-top:19px;border-top:1px solid #DCE6EF;margin:34px 0 13px}
+</style><style id="summary-action-comparison-style">
+.summary-second{margin:26px 0 30px;padding:0 0 18px;border-bottom:1px solid #DCE6EF}
+.summary-purpose{text-align:center;color:#414B57;margin:30px 0 24px;line-height:1.7;font-size:clamp(14px,3.8vw,16px)}
+.summary-purpose span,.summary-purpose strong{display:block}
+.summary-purpose strong{font-family:var(--reading-serif);font-size:clamp(22px,6vw,28px);color:#244563;font-weight:700;margin:2px 0}
+.summary-comparison{border:1px solid #E0E5EB;border-radius:7px;padding:clamp(7px,2vw,12px);margin:0 0 24px;background:#fff;display:grid;gap:8px}
+body main article .summary-comparison h3{font-family:var(--reading-sans);font-size:clamp(14px,4vw,19px);color:#183650;text-align:center;font-weight:700;line-height:1.5;margin:3px 0 5px;padding:0;border:0;letter-spacing:0}
+body main article .summary-comparison h3::after,body main article .summary-comparison h3::before{display:none}
+.summary-compare-row{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:7px;align-items:stretch}
+.summary-compare-head>div{display:flex;flex-direction:column;align-items:center;justify-content:center;text-align:center;padding:9px 4px;border-radius:5px;gap:6px;line-height:1.5}
+.summary-compare-head .wrong{background:#F5F5F5}.summary-compare-head .right{background:#EAF1F8}
+.summary-compare-head strong{font-size:clamp(12px,3.5vw,16px);color:#183650}
+.summary-compare-head .wrong strong{color:#B64A46}
+.summary-compare-head span{font-size:clamp(10px,3vw,13px);color:#666;line-height:1.5}
+.summary-compare-cell{border:1px solid #E0E0E0;border-radius:5px;display:flex;flex-direction:column;align-items:center;justify-content:center;text-align:center;padding:12px 5px;min-height:88px;gap:7px;color:#414141;line-height:1.55;font-size:clamp(12px,3.5vw,15px);overflow-wrap:break-word;word-break:normal;line-break:strict}
+.summary-compare-cell.right{border-color:#DCE3EA;color:#183650;font-weight:600}
+.summary-compare-cell svg{width:24px;height:24px;fill:none;stroke:#92989D;stroke-width:1.7;stroke-linecap:round;stroke-linejoin:round;flex:none}
+.summary-compare-cell.right svg{stroke:#244563}
+.summary-compare-result{background:#183650;color:#fff;font-weight:700;font-size:clamp(12px,3.65vw,16px);line-height:1.6;text-align:center;border-radius:5px;padding:12px 5px}
+</style><style id="summary-service-differences-style">
+.summary-third{margin:26px 0 30px;padding:0 0 16px;border-bottom:1px solid #DCE6EF}
+.summary-third .summary-purpose strong{font-size:clamp(18px,5.1vw,26px);line-height:1.65}
+.summary-service-figures{display:grid;gap:12px;margin:0 0 24px}
+body main article .summary-service-figures .summary-figure{margin:0;padding:0;border:0}
+body main article .summary-service-figures .summary-figure img{display:block;width:100%;max-width:100%;height:auto;margin:0;border:0;border-radius:0}
+</style><style id="summary-solution-style">
+#summary-solution{margin:30px 0 0;padding:0 0 10px}
+.summary-roles{display:grid;gap:10px;margin:0 0 25px}
+.summary-role{border:1px solid #DCE3EA;background:#fff;border-radius:7px;padding:clamp(11px,3.7vw,20px)}
+.summary-role-heading{display:flex;gap:12px;align-items:center;padding:0 0 12px;border-bottom:1px solid #DCE3EA;color:#244563}
+.summary-role-heading svg{width:36px;height:36px;flex:none;fill:none;stroke:currentColor;stroke-width:1.6;stroke-linecap:round;stroke-linejoin:round}
+.summary-role-heading strong,.summary-role-heading span{display:block;line-height:1.65}
+.summary-role-heading strong{font-size:clamp(17px,4.8vw,22px)}
+.summary-role-heading span{font-size:clamp(13px,3.9vw,16px);font-weight:600}
+.summary-role dl{margin:8px 0 0;padding:0}
+.summary-role dl>div{display:grid;grid-template-columns:minmax(76px,32%) minmax(0,1fr);align-items:start;gap:8px;padding:9px 0;line-height:1.65}
+.summary-role dt{font-weight:700;color:#244563;font-size:clamp(12px,3.7vw,16px)}
+.summary-role dd{margin:0;color:#414141;font-size:clamp(12px,3.7vw,16px)}
+.summary-role-arrow{text-align:center;color:#244563;font-size:25px;line-height:1.2}
+body main article #summary-solution .summary-focus{margin:26px 0 20px}
+</style><style id="intro-inline-endings">
+body main article .source-text .key-statement:first-child .opening-statement>span.intro-opening-inline{display:block;white-space:nowrap;font-size:min(1em,5.6cqi);letter-spacing:-.025em;line-height:1.75}
+body main article .source-text .opening-statement .intro-ending,body main article .source-text .editorial-finale .intro-ending{display:inline;font-family:var(--reading-sans);font-size:.69em;font-weight:400;color:var(--reading-ink);letter-spacing:0;white-space:nowrap}
+body main article .source-text .editorial-finale{container-type:inline-size}
+body main article .source-text .editorial-finale>span.intro-finale-inline{display:block;white-space:nowrap;font-size:min(1em,7cqi);font-weight:700;letter-spacing:0;line-height:1.75}
+</style><style id="manual-semantic-colors">
+/* Body emphasis: normal/example = ink; key concept = navy; problem/caution = red. */
+body main article .source-text .source-blue{color:#244563!important}
+body main article .source-text .source-red{color:#b43c3c!important}
+body main article .source-text .source-neutral{color:#414b57!important;font-weight:400!important}
+body main article .source-text .source-brown{color:#414b57!important}
+body main article .source-text .reading-tail{color:inherit}
+body main article .source-text>p.c03-hope-statement .c03-hope-conclusion>strong.source-red{color:#b43c3c!important}
+body main article.reading-final .notice,body main article.reading-final .notice .reading-emphasis{color:#b43c3c!important}
+body main article.reading-final .reading-principle{font-weight:700;color:#244563}
+</style></head><body id="top"><svg xmlns="http://www.w3.org/2000/svg" style="display:none"><symbol id="menu" viewBox="0 0 24 24"><path d="M4 8h16M4 15h10"/></symbol><symbol id="searchIcon" viewBox="0 0 24 24"><circle cx="10.5" cy="10.5" r="6.5"/><path d="m16 16 5 5"/></symbol><symbol id="right" viewBox="0 0 24 24"><path d="m9 5 7 7-7 7"/></symbol><symbol id="left" viewBox="0 0 24 24"><path d="m15 5-7 7 7 7"/></symbol><symbol id="list" viewBox="0 0 24 24"><path d="M8 6h13M8 12h13M8 18h13M3 6h.01M3 12h.01M3 18h.01"/></symbol><symbol id="up" viewBox="0 0 24 24"><path d="M12 20V5m-6 6 6-6 6 6"/></symbol></svg><header><div class="header-inner"><p class="eyebrow">INTRODUCTION</p><h1>はじめに</h1><p class="lead">論理的思考と行動の具体性</p></div></header><main><article><section class="source-page" data-original-page="3"><h2>論理的思考と行動の具体性</h2><div class="source-text"><p class="key-statement"><strong class="focus-line opening-statement"><span>稼ぎは、</span><span class="intro-opening-inline"><strong class="source-blue">「論理的思考」</strong>と<strong class="source-blue">「行動」</strong>で<span class="intro-ending">決まります。</span></span></strong></p><p><span>急に</span><strong class="source-blue">「論理的思考」</strong><span>と言われると、難しく聞こえるかもしれません。</span><br class="reading-break"><span>しかし、やることは単純です。</span><strong class="source-blue question-line"><span>「なぜ？」</span><span>「何を？」</span><span>「どのように？」</span></strong><span>これを考えるだけです。</span><br class="reading-break"><span>目的を明確にして、やることとやり方を決める。あとは行動するだけです。</span></p><p><span>とても単純なのに誰もやらない。やらない理由は２つ。</span><span class="focus-line"><strong class="source-red">「分からない」</strong><span>か</span><strong class="source-red">「面倒」</strong><span>かです。</span></span><span>やり方が分からない。</span><br class="reading-break"><span>思考方法が分からない。</span><br class="reading-break"><span>なんとなく分かっているけど、面倒くさい。</span><br><br><span>大体このどれかです。</span></p><figure class="illustration-slot"><img src="./understanding-versus-inaction.webp" alt="分からない状態と、分かっていてやらない状態の比較" width="1774" height="887" style="display:block;width:100%;height:auto;margin:0;border:0;border-radius:0"><figcaption>「分からない」と「分かっていてやらない」は別の問題です。</figcaption></figure><p><span>分かっているのに</span><strong class="source-red">「面倒」</strong><span>でやらない。</span><br><br><strong class="source-neutral">これは「好きにしてくれ」です。</strong><br><span>結果が出なくても文句言われる筋合いがありません。</span></p><p><span>問題は、</span><strong class="source-red">「分からない」</strong><span>方です。</span></p><p><span>やり方を知らない。</span><br><span>教わっていない。</span><br><span>聞いたこともない。</span><br><span>聞いたけど理解できていない。</span></p><p><span>このような状況が、この業界では当たり前に起きています。</span><br><span>女の子が分からないのになぜスタッフは教えないか分かりますか？</span></p><p><span>答えは簡単です。</span><strong class="source-red focus-line editorial-key"><span style="display:block;font-size:inherit;font-weight:inherit">お店も正解を分かって</span><span style="display:block;font-size:inherit;font-weight:inherit">いないからです。</span></strong></p><p><span>女の子に「どうしたらいいですか？」と聞かれても</span><span class="quote-lines"><span>「出勤をもっと増やして」</span><span>「ブログを更新して」</span><span>「接客を頑張って」</span></span><span>一見、具体的に聞こえます。</span><br class="reading-break"><span>しかし、このような回答はまったく具体的ではありませんし、具体性のない行動を行っても成果（稼ぎ）に変わることもありません。</span></p><figure class="illustration-slot"><img src="./vague-staff-instructions.webp" alt="具体性のない指示をするスタッフと困惑するセラピスト" width="1774" height="887" style="display:block;width:100%;height:auto;margin:0;border:0;border-radius:0"><figcaption>行動を指示されても、何をどう変えるのか分からない。</figcaption></figure>
+<figure class="illustration-slot"><img src="./staff-advice-loop.webp" alt="同じ指示を繰り返しても成果が出ないことに気づいているスタッフ" width="1774" height="887" style="display:block;width:100%;height:auto;margin:0;border:0;border-radius:0"></figure><p><span class="quote-lines"><span><strong>出勤増やして！</strong></span><span><strong>ブログをもっとやって！</strong></span><span><strong>接客頑張って！</strong></span></span><span>こんな答えに価値はありません。</span></p><p class="key-statement"><strong class="focus-line editorial-question editorial-question-two-lines">では、成果に導く<br>「具体性」とは何か。</strong></p><p class="source-example"><strong class="source-neutral example-question">出勤を増やせば稼げる？</strong><br class="reading-break"><span>　出勤は「稼ぎの幅」に過ぎません。</span><br class="reading-break"><span>　なぜ増やすのか。いつ増やすのか。これが明確でなければ、稼ぎは変わりません。</span></p><p class="source-example"><strong class="source-neutral example-question">ブログ更新で稼げるのか？</strong><br class="reading-break"><span>　どの画像の何がどうダメなのか。どのような画像を使用するのか。</span><br class="reading-break"><span>　投稿時間はいつか。投稿回数は何回か。ここまで決めて具体的な指摘や行動です。</span></p><p class="source-example"><strong class="source-neutral example-question">接客を「頑張る」とは何か？</strong><br class="reading-break"><span>　具体的にどのように？</span><br class="reading-break"><span>　この問いに、具体性と整合性を持って答えられる人を、未だに見たことがありません。</span></p></div></section><section class="source-page" data-original-page="4"><h2>論理的思考と行動の具体性</h2><div class="source-text"><p><span>女性は、稼げていないからスタッフに相談をするのです。</span><br class="reading-break"><span>その答えが</span><strong class="source-neutral focus-line">「今やっている事を言われても…」</strong><span>ということです。</span></p><p><span>では、具体的に何をどう頑張るのか。</span></p><p><span>まずは目的を明確にすることです。目的は一つ。</span><strong class="source-blue focus-line editorial-key">収入をつくること。</strong><span>これが正解です。</span><br class="reading-break"><span>仕事である以上、目的は収入です。趣味ではありません。</span></p><p><span>当たり前だと思うかもしれません。</span><br class="reading-break"><span>しかし、この当たり前を正しく理解し、伝えることが重要です。</span><br class="reading-break"><span>稼げない原因の多くは、正しい稼ぎ方を教えられていないことにあります。</span></p><p class="key-statement"><span>つまり、</span><strong class="source-blue focus-line">お店の問題です。</strong></p><p><span>一方で、論理的思考がなくても稼げている人は存在します。</span><br class="reading-break"><span>人柄や感性、努力によって</span><strong class="source-blue">「選ばれる状態」</strong><span>をつくれているからです。</span></p><p><span>稼げる人は、どの店にいても結果を出します。</span><br class="reading-break"><span>お店の力はきっかけに過ぎず、成果をつくるのは常に本人です。</span></p><p><span>収入をつくるために出勤するわけですから、出勤しなければ、今日も明日以降も収入は生まれません。</span><br><span>ブログも同じです。収入にならない販売促進は、時間の無駄です。</span></p><figure id="intro-income-satisfaction-visual" class="illustration-slot" style="width:100%;max-width:none;margin:20px 0 24px;padding:0" aria-label="出勤・ブログ・サービスの目的と顧客満足"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1024 1536" role="img" aria-labelledby="intro-visual-title intro-visual-desc" style="display:block;width:100%;max-width:none;height:auto;margin:0;fill:none;stroke:none;font-family:'Noto Sans JP','Hiragino Kaku Gothic ProN','Yu Gothic',Meiryo,sans-serif"><title id="intro-visual-title">収入の向上・安定と顧客満足を構成する要素</title><desc id="intro-visual-desc">出勤でお客様と出会う機会を増やす。ブログで興味を持ってもらい予約につなげる。サービスで満足度を高めリピートにつなげる。すべての行動のゴールは収入の向上・安定。顧客満足の構成例は人柄・人間性90%、技術10%。技術だけではなく、人柄が重要。</desc><defs><linearGradient id="iv-bg" x1="0" y1="0" x2="1" y2="1" gradientUnits="objectBoundingBox"><stop stop-color="#e9f6fe"/><stop offset=".5" stop-color="#cce8fc"/><stop offset="1" stop-color="#e5f3fc"/></linearGradient><linearGradient id="iv-card" x1="0" y1="0" x2="1" y2="1" gradientUnits="objectBoundingBox"><stop stop-color="#fff"/><stop offset="1" stop-color="#e4f0f9"/></linearGradient><linearGradient id="iv-blue" x1="0" y1="0" x2="1" y2="1" gradientUnits="objectBoundingBox"><stop stop-color="#2788db"/><stop offset=".52" stop-color="#064884"/><stop offset="1" stop-color="#2179cb"/></linearGradient><linearGradient id="iv-icon" x1="0" y1="0" x2="1" y2="1" gradientUnits="objectBoundingBox"><stop stop-color="#eaf7ff"/><stop offset="1" stop-color="#b6dcf6"/></linearGradient><filter id="iv-shadow" x="-15%" y="-30%" width="130%" height="175%"><feDropShadow dx="0" dy="12" stdDeviation="13" flood-color="#2c7ebc" flood-opacity=".18"/></filter></defs><rect width="1024" height="1536" fill="#fff"/><rect x="32" y="16" width="960" height="724" rx="34" fill="url(#iv-bg)"/><g fill="url(#iv-card)" filter="url(#iv-shadow)"><rect x="64" y="46" width="896" height="137" rx="28"/><rect x="64" y="220" width="896" height="143" rx="28"/><rect x="64" y="398" width="896" height="143" rx="28"/></g><g fill="url(#iv-icon)"><rect x="128" y="61" width="121" height="109" rx="32"/><rect x="128" y="237" width="121" height="109" rx="32"/><rect x="128" y="414" width="121" height="109" rx="32"/></g><g fill="none" stroke="#073c79" stroke-width="7" stroke-linecap="round" stroke-linejoin="round"><rect x="154" y="86" width="69" height="64" rx="8"/><path d="M154 103h69M170 78v16M207 78v16"/><path d="M171 119h2m15 0h2m15 0h2M171 136h2m15 0h2m15 0h2"/><path d="M183 324h-30v-67h52v24M165 274h26m-26 13h20m-20 13h13M186 322l10-25 24-22 10 11-24 25z"/><path d="M190 508c-9-5-43-29-43-44 0-25 30-31 43-11 13-20 43-14 43 11 0 15-34 39-43 44zM190 442v-14m17 16 9-12m-2 27 15-7"/></g><g stroke="#668fb8" stroke-width="2.5"><path d="M513 76v74M513 253v75M513 430v76"/></g><g fill="#073772" font-weight="750" text-anchor="middle"><text x="346" y="139" font-size="58">出勤</text><text x="369" y="315" font-size="56">ブログ</text><text x="382" y="493" font-size="51">サービス</text></g><g fill="#19283d" font-weight="600" font-size="32"><text x="580" y="99">お客様と出会う</text><text x="580" y="144">機会を増やす</text><text x="580" y="277">興味を持ってもらい、</text><text x="580" y="321">予約につなげる</text><text x="580" y="455">満足度を高め、</text><text x="580" y="500">リピートにつなげる</text></g><g fill="url(#iv-blue)" stroke="#fff" stroke-width="4" stroke-linejoin="round"><path d="M478 184h68l-34 34z"/><path d="M478 362h68l-34 34z"/><path d="M478 540h68l-34 36z"/></g><rect x="56" y="584" width="912" height="129" rx="34" fill="url(#iv-blue)"/><g stroke="#fff" stroke-width="7" stroke-linecap="round" stroke-linejoin="round" fill="none"><ellipse cx="219" cy="638" rx="38" ry="14"/><path d="M181 638v24c0 19 76 19 76 0v-24M198 674c24 8 59 3 59-12v17c0 12-20 17-41 15M215 606l-7-13m29 13 9-13m-48 16-15-8"/><ellipse cx="185" cy="674" rx="29" ry="11"/><path d="M156 674v13c0 15 58 15 58 0v-13"/><path d="M321 608v78" stroke-width="4"/></g><text x="632" y="672" fill="#fff" font-size="62" font-weight="800" text-anchor="middle">収入の向上・安定</text><text x="512" y="754" font-size="31" fill="#465165" text-anchor="middle" font-weight="600">すべての行動のゴールは一つ。</text><g fill="#202733" font-size="34" font-weight="500"><text x="64" y="826">そして、サービス。</text><rect x="316" y="844" width="473" height="46" rx="5" fill="#cbeafa"/><text x="64" y="879">技術や接客は、</text><text x="326" y="879" fill="#073772" font-weight="750">顧客満足をつくる「一部」</text><text x="797" y="879">でしか</text><text x="64" y="930">ありません。技術を上げるだけで、顧客満足が大きく</text><text x="64" y="979">変わるわけではありません。</text></g><rect x="24" y="1014" width="976" height="505" rx="29" fill="url(#iv-bg)"/><rect x="42" y="1026" width="940" height="78" rx="27" fill="url(#iv-blue)"/><text x="512" y="1078" fill="#fff" font-weight="750" text-anchor="middle" font-size="44">顧客満足を構成する要素</text><g fill="none" stroke="#145b9f" stroke-width="7" stroke-linecap="round" stroke-linejoin="round"><circle cx="164" cy="1168" r="27"/><path d="M116 1242v-6c0-23 20-42 48-42s48 19 48 42v6z"/></g><path d="M568 1146v123" stroke="#91afd0" stroke-width="2.5"/><g fill="none" stroke="#6688ac" stroke-width="7" stroke-linecap="round" stroke-linejoin="round"><path d="M698 1186s-26-17-26-30c0-15 18-20 26-7 8-13 26-8 26 7 0 13-26 30-26 30zM632 1216l20-11 26 19 26-13c12-5 20 6 9 14l-37 23-25-11-11 4zM678 1224l-17-6"/><path d="M713 1210l17-14c9-7 19 3 10 11l-22 19"/></g><g text-anchor="middle" font-weight="750"><text x="356" y="1160" fill="#073772" font-size="42">人柄・人間性</text><text x="358" y="1260" fill="#084d90" font-size="108">90<tspan font-size="72">%</tspan></text><text x="840" y="1167" fill="#4f6685" font-size="38">技術</text><text x="840" y="1252" fill="#6688ac" font-size="84">10<tspan font-size="56">%</tspan></text></g><rect x="56" y="1291" width="912" height="66" rx="22" fill="#acd6f5"/><path d="M78 1291h763v66H78a22 22 0 0 1-22-22v-22a22 22 0 0 1 22-22z" fill="url(#iv-blue)"/><text x="450" y="1336" font-weight="750" font-size="40" text-anchor="middle" fill="#fff">90%</text><text x="906" y="1336" font-weight="750" font-size="38" text-anchor="middle" fill="#073772">10%</text><text x="512" y="1431" font-size="47" fill="#073772" font-weight="800" text-anchor="middle">技術だけではなく、人柄が重要。</text><path d="M148 1460q363-44 725 4" stroke="#91cef8" stroke-width="8" stroke-linecap="round" fill="none"/></svg></figure><p><span>大切なのは、</span><strong class="source-blue focus-line editorial-key">「もっと満足してほしい」</strong><span>と考えるマインドです。</span></p><p><span>ここから先も、当たり前の話が続きます。</span><br class="reading-break"><span>その当たり前を理解し、実行するかどうかは、あなた次第です。</span></p><p><span>お店が適切な指導をしても、それだけで稼げるわけではありません。</span><br class="reading-break"><span>稼ぐための考え方を理解し、具体的な行動を継続する必要があります。</span></p><p><span class="focus-line">論理的な思考と行動。</span><span>これがなければ、稼げる状態をつくることはできません。</span></p><p><span>自分の収入をつくるのも、変化させるのも自分自身です。</span><br class="reading-break"><span>すべて、当事者であるあなたの行動でしか変えられません。</span></p><p><span><strong class="source-blue">稼げるか？</strong><span>、</span><strong class="source-red">稼げないか？</strong><span>は、</span></span><strong class="source-blue focus-line editorial-finale"><span class="intro-finale-inline">入店初日からの行動で<span class="intro-ending">決まります。</span></span></strong><span>今日からのあなたの行動が、今日以降の稼ぎをつくります。</span></p></div></section><section class="original-diagram" data-source-diagram-page="5"><div class="summary-boundary"><div class="summary-kicker"><span>SUMMARY</span></div><h2>ここまでのまとめ</h2></div><div class="summary-first" id="summary-first" hidden><figure class="summary-figure"><img src="./summary-why-no-income.webp" width="1774" height="887" alt="稼げないのはなぜ？ 店側の問題と本人の問題が、具体性のない行動・成果につながらない頑張りを生み、結果として稼げない。" onload="document.getElementById('summary-first').hidden=false;document.getElementById('summary-first-fallback').hidden=true;"></figure><div class="summary-note"><p>店側に適切な知識がなければ、具体的な指導はできない。</p><p>本人も、何をすべきか、何のために行うのかを理解できず、成果につながらない行動を繰り返してしまう。</p><p class="summary-focus">問題は努力不足ではなく、<br>知識不足と目的の欠落にある。</p></div></div><div id="summary-first-fallback"><h2>なぜ稼げないのか？</h2><p>頑張っているのに稼げない。<br>お店に言われたことを行っているのに稼げない。<br>そのようなことが当たり前に繰り返されるのが、一対一の接客業です。</p><p class="point editorial-center"><span>問題の本質は、</span><strong>「知識不足」と「目的の欠落」</strong><span>にある。</span></p><p>出勤・ブログ・サービスを頑張っても、<wbr>収入につながらなければ意味がない。</p><h3>稼げない3つの根本問題</h3><div class="original-card reading-problem"><h3><span class="reading-number">01</span> 店側に適切な知識がない</h3><p><span class="reading-list"><span>「もっと出勤して」</span><span>「ブログやって」</span><span>「サービス頑張って」</span></span>という指示しかできない。</p><p>何をすればいいのか、なぜ必要なのか、どのように行うのかを具体的に示せない。</p></div></div><div class="summary-second" id="summary-action-comparison"><div class="summary-purpose"><span>本来の目的は一貫して</span><strong>「収入をつくる」</strong><span>こと</span></div><div class="summary-comparison"><h3>行動そのものが目的になっていないか？</h3><div class="summary-compare-row summary-compare-head"><div class="wrong"><strong>間違った考え方</strong><span>行動することが目的</span></div><div class="right"><strong>本来の考え方</strong><span>収入をつくるための行動</span></div></div><div class="summary-compare-row"><div class="summary-compare-cell wrong"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="5" width="18" height="16" rx="2"/><path d="M16 3v4M8 3v4M3 10h18M8 14h2m4 0h2m-8 4h2m4 0h2"/></svg><span>とにかく出勤する</span></div><div class="summary-compare-cell right"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="5" width="18" height="16" rx="2"/><path d="M16 3v4M8 3v4M3 10h18M8 14h2m4 0h2m-8 4h2m4 0h2"/></svg><span>目標金額に見合った出勤機会を確保する</span></div></div><div class="summary-compare-row"><div class="summary-compare-cell wrong"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="7" y="2" width="10" height="20" rx="2"/><path d="M11 18h2"/></svg><span>とにかくブログを書く</span></div><div class="summary-compare-cell right"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="7" y="2" width="10" height="20" rx="2"/><path d="M11 18h2"/></svg><span>イメージ戦略を理解して予約につなげる</span></div></div><div class="summary-compare-row"><div class="summary-compare-cell wrong"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 21 3.8 13a5.5 5.5 0 0 1 7.8-7.8l.4.4.4-.4a5.5 5.5 0 0 1 7.8 7.8L12 21Z"/><path d="m12 5.6-3 3a1.8 1.8 0 0 0 2.5 2.5l1.5-1.5 5.3 5.2M9.3 16.3l2-2m.4 4.5 2-2"/></svg><span>基本接客をサービスだと勘違いしている</span></div><div class="summary-compare-cell right"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 21 3.8 13a5.5 5.5 0 0 1 7.8-7.8l.4.4.4-.4a5.5 5.5 0 0 1 7.8 7.8L12 21Z"/><path d="m12 5.6-3 3a1.8 1.8 0 0 0 2.5 2.5l1.5-1.5 5.3 5.2M9.3 16.3l2-2m.4 4.5 2-2"/></svg><span>顧客満足を高め、次回予約につなげる</span></div></div><div class="summary-compare-result">行動は手段であり、目的ではない。</div></div><div class="summary-note"><p>出勤すること、ブログを書くこと、接客をすること。それ自体が仕事の目的ではない。</p><p>一つ一つの行動には、収入をつくるための目的がある。その目的を理解していなければ、何を改善すべきかも分からない。</p><p class="summary-focus">頑張ることが目的ではない。<br>収入につながる努力が必要である。</p></div></div><div class="summary-third" id="summary-service-differences"><div class="summary-purpose"><strong>「基本接客・技術・サービス」</strong><span>の違いを理解する</span></div><div class="summary-service-figures"><figure class="summary-figure"><img src="./summary-basic.webp" width="1400" height="700" alt="基本接客：挨拶や言葉遣い、親切丁寧な対応"></figure><figure class="summary-figure"><img src="./summary-technique.webp" width="1400" height="800" alt="技術：マッサージや施術など、習得したスキルの提供"></figure><figure class="summary-figure"><img src="./summary-service.webp" width="1400" height="700" alt="サービス：お客様の要望を先読みし、求められる前に自ら提供する。気遣い・心配り・先読み"></figure></div><div class="summary-note"><p>基本接客や技術は、お客様がお金を支払っている以上、提供すべきものです。</p><p>しかし、基本接客や技術を提供することと、お客様にサービスを提供することは、意味が違います。</p><p>お客様の気持ちを考え、要望を先読みし、自ら行動する。その根本にあるのが、気遣いと心配りです。</p><p>この違いを理解していなければ、接客をしただけで、サービスをしたつもりになってしまいます。</p><p class="summary-focus">接客をすることと、<br>顧客満足をつくることは違う。</p></div></div><div id="summary-solution"><div class="summary-purpose"><span>解決のカギは、</span><strong>「適切な知識」と<br>「適切な行動」</strong><span>の掛け算</span></div><div class="summary-roles"><div class="summary-role"><div class="summary-role-heading"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 4h18v12H3zM12 16v5m-5 0h10M7 8h10M7 12h6"/></svg><div><strong>店側の役割</strong><span>適切な知識を伝える</span></div></div><dl><div><dt>なぜ？</dt><dd>行動する目的・理由</dd></div><div><dt>何を？</dt><dd>必要な行動の内容</dd></div><div><dt>どのように？</dt><dd>具体的な方法・基準</dd></div></dl></div><div class="summary-role-arrow" aria-hidden="true">↓</div><div class="summary-role"><div class="summary-role-heading"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="7" r="4"/><path d="M4 21v-2a8 8 0 0 1 16 0v2"/></svg><div><strong>女性の役割</strong><span>理解し、適切に行動する</span></div></div><dl><div><dt>理解</dt><dd>行動の目的を理解する</dd></div><div><dt>実行</dt><dd>適切な行動を継続する</dd></div><div><dt>改善</dt><dd>結果を確認し、行動を見直す</dd></div></dl></div></div><div class="summary-note"><p>店側の役割は、単に行動を指示することではない。</p><p>なぜ必要なのか、何をすべきなのか、どのように行うのかを具体的に伝えることである。</p><p>女性の役割は、その知識を正しく理解し、目的に沿った行動を継続することである。</p><p class="summary-focus">知識がなければ、<br>適切な行動は生まれない。</p><p class="summary-focus">行動しなければ、<br>知識は成果にならない。</p></div></div></section></article></main><nav class="bottom" aria-label="固定ナビゲーション"><div class="nav-inner"><button type="button" id="tocToggle" aria-controls="tocDrawer" aria-expanded="false"><svg aria-hidden="true"><use href="#list"/></svg>目次</button><a href="#top"><svg><use href="#up"/></svg>ページTOP</a><a href="../"><svg><use href="#left"/></svg>前の章</a><a href="../chapter-01/"><svg><use href="#right"/></svg>次の章</a></div></nav><div id="tocLayer" class="toc-layer" hidden><aside id="tocDrawer" class="toc-panel" aria-labelledby="tocHeading"><div class="toc-heading"><h2 id="tocHeading">CONTENTS</h2><button type="button" id="tocClose" class="toc-close" aria-label="目次を閉じる"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 6l12 12M18 6L6 18"/></svg></button></div><ol class="toc-items"><li class="chapter"><span class="num">—</span><a href="../">TOP</a><svg aria-hidden="true"><use href="#right"/></svg></li><li class="chapter" aria-current="page"><span class="num">00</span><a href="#top">はじめに</a><svg aria-hidden="true"><use href="#right"/></svg></li>
+<li class="chapter"><span class="num">01</span><a href="../chapter-01/">稼ぎの構成と仕事を理解する</a><svg aria-hidden="true"><use href="#right"/></svg></li>
+<li class="chapter"><span class="num">02</span><a href="../chapter-02/">顧客満足とベネフィット</a><svg aria-hidden="true"><use href="#right"/></svg></li>
+<li class="chapter"><span class="num">03</span><a href="../chapter-03/">数値設定と新人期間</a><svg aria-hidden="true"><use href="#right"/></svg></li>
+<li class="chapter"><span class="num">04</span><a href="../chapter-04/">基礎行動 Ⅰ ― 出勤</a><svg aria-hidden="true"><use href="#right"/></svg></li>
+<li class="chapter"><span class="num">05</span><a href="../chapter-05/">基礎行動 Ⅱ ― 販売促進</a><svg aria-hidden="true"><use href="#right"/></svg></li>
+<li class="chapter"><span class="num">06</span><a href="../chapter-06/">基礎行動 Ⅲ ― 接客とサービス</a><svg aria-hidden="true"><use href="#right"/></svg></li>
+<li class="chapter"><span class="num">07</span><a href="../chapter-07/">KPI・重要業績評価指標</a><svg aria-hidden="true"><use href="#right"/></svg></li>
+<li class="chapter"><span class="num">08</span><a href="../chapter-08/">顧客満足と本指名</a><svg aria-hidden="true"><use href="#right"/></svg></li>
+<li class="chapter"><span class="num">09</span><a href="../chapter-09/">今日からやること</a><svg aria-hidden="true"><use href="#right"/></svg></li></ol></aside></div><script>
+(()=>{const toggle=document.getElementById('tocToggle'),layer=document.getElementById('tocLayer'),drawer=document.getElementById('tocDrawer'),close=document.getElementById('tocClose'),footer=document.querySelector('.bottom');
+function fit(){document.documentElement.style.setProperty('--toc-footer-height',footer.getBoundingClientRect().height+'px')}
+function setOpen(open){if(open)fit();layer.hidden=!open;toggle.setAttribute('aria-expanded',String(open));if(open){close.focus({preventScroll:true})}else if(drawer.contains(document.activeElement)){toggle.focus({preventScroll:true})}}
+toggle.addEventListener('click',()=>setOpen(layer.hidden));close.addEventListener('click',()=>setOpen(false));
+document.addEventListener('click',e=>{if(!layer.hidden&&!drawer.contains(e.target)&&!toggle.contains(e.target))setOpen(false)});
+document.addEventListener('keydown',e=>{if(e.key==='Escape'&&!layer.hidden){e.preventDefault();setOpen(false)}});
+window.addEventListener('resize',fit);if(typeof ResizeObserver!=='undefined')new ResizeObserver(fit).observe(footer);fit();
+})();
+</script><script>(()=>{const layer=document.getElementById('tocLayer');const obs=new MutationObserver(()=>document.body.classList.toggle('drawer-open',!layer.hidden));obs.observe(layer,{attributes:true,attributeFilter:['hidden']});const a=layer.querySelector('[aria-current="page"] a');if(a)a.addEventListener('click',()=>document.getElementById('tocClose').click());})();</script><script>
+(()=>{const root=document.documentElement,reduce=matchMedia('(prefers-reduced-motion: reduce)');let busy=false;
+function chapterIndex(url){const p=url.pathname.replace(/index\.html$/,'').replace(/\/$/,'');const m=p.match(/\/therapist-manual-preview(?:\/(introduction|chapter-0[1-9]))?$/);return !m?null:!m[1]?-1:m[1]==='introduction'?0:Number(m[1].slice(-2))}
+document.addEventListener('click',e=>{const a=e.target.closest?.('a[href]');if(!a||e.defaultPrevented||e.button!==0||e.metaKey||e.ctrlKey||e.shiftKey||e.altKey||a.download||(a.target&&a.target!=='_self'))return;
+const to=new URL(a.href,location.href),from=new URL(location.href),i=chapterIndex(from),j=chapterIndex(to);
+if(to.origin!==from.origin||i===null||j===null||i===j||reduce.matches)return;
+e.preventDefault();if(busy)return;busy=true;const direction=j<i?'back':'forward',target=a.closest('.chapter')||a;target.classList.add('manual-book-press');root.dataset.bookDirection=direction;
+try{sessionStorage.setItem('manual-book-direction',JSON.stringify({path:to.pathname,at:Date.now(),direction}))}catch(err){}
+const go=()=>location.assign(to.href);
+setTimeout(()=>{if('CSSViewTransitionRule' in window&&'onpageswap' in window){go();return}const sheet=document.createElement('div');sheet.className='manual-book-sheet';sheet.dataset.direction=direction;sheet.setAttribute('aria-hidden','true');document.body.append(sheet);setTimeout(go,460)},95);
+});
+window.addEventListener('pageshow',()=>{busy=false;document.querySelectorAll('.manual-book-press').forEach(el=>el.classList.remove('manual-book-press'));document.querySelectorAll('.manual-book-sheet').forEach(el=>el.remove())});
+})();
+</script><script id="manual-layout-check">
+(()=>{if(!new URLSearchParams(location.search).has('layoutcheck'))return;
+const start=()=>{const p=document.querySelector('.source-page[data-original-page="4"] .source-text>p'),main=document.querySelector('main');if(!p||!main)return;
+const panel=document.createElement('div');panel.setAttribute('role','region');panel.setAttribute('aria-label','表示診断');panel.style.cssText='position:fixed;inset:8px 8px auto;z-index:2147483647;background:#fff;border:2px solid #28558d;border-radius:8px;box-shadow:0 3px 18px #0003;padding:12px;font:13px/1.5 system-ui,sans-serif;color:#172b40;max-height:75vh;overflow:auto;white-space:normal;overflow-wrap:anywhere';
+const out=document.createElement('pre');out.style.cssText='white-space:pre-wrap;font:12px/1.55 monospace;margin:8px 0;color:#172b40';const close=document.createElement('button');close.textContent='閉じる';close.style.cssText='display:block;background:#28558d;color:#fff;padding:6px 14px;border-radius:4px';close.onclick=()=>panel.remove();panel.append('表示診断 20261214-1055',out,close);document.body.append(panel);
+const lines=el=>{const walker=document.createTreeWalker(el,NodeFilter.SHOW_TEXT);let n;const rows=[];while(n=walker.nextNode()){for(let i=0;i<n.length;i++){const range=document.createRange();range.setStart(n,i);range.setEnd(n,i+1);const rect=range.getBoundingClientRect();if(!rect.width||!rect.height)continue;const top=Math.round(rect.top);let row=rows.find(x=>Math.abs(x.top-top)<4);if(!row){row={top,text:'',right:0};rows.push(row)}row.text+=n.data[i];row.right=Math.max(row.right,rect.right)}}return rows.map(x=>x.text+' ['+Math.round(x.right-el.getBoundingClientRect().left)+'px]').join('\n')};
+const measure=()=>{if(!panel.isConnected)return;const cs=getComputedStyle(p),box=p.getBoundingClientRect(),ms=getComputedStyle(main),clone=p.cloneNode(false);clone.textContent=p.querySelector('span').textContent;clone.style.cssText='position:absolute!important;visibility:hidden!important;left:0!important;top:0!important;width:'+box.width+'px!important;max-width:none!important;margin:0!important;padding:0!important;text-wrap:wrap!important;text-wrap-style:auto!important;white-space:normal!important;word-break:normal!important;line-break:normal!important;overflow-wrap:normal!important';p.parentElement.append(clone);const raw=lines(clone);clone.remove();out.textContent=['画面: '+innerWidth+'px / DPR '+devicePixelRatio,'実表示: '+(visualViewport?.width?.toFixed(1)||'不明')+'px','本文: '+box.width.toFixed(1)+'px / 左 '+box.left.toFixed(1),'ページ: '+document.body.getBoundingClientRect().width.toFixed(1)+'px','左右余白: '+ms.paddingLeft+' / '+ms.paddingRight,'文字: '+cs.fontSize+' / '+cs.letterSpacing,'書体: '+cs.fontFamily,'改行: '+cs.textWrap+' / '+(cs.textWrapStyle||'未対応'),'禁則: '+cs.lineBreak+' / '+cs.wordBreak,'実際の改行:',lines(p),'装飾なしの比較:',raw].join('\n')};measure();document.fonts?.ready.then(measure);window.addEventListener('resize',measure);};
+if(document.readyState==='loading')document.addEventListener('DOMContentLoaded',start,{once:true});else start();
+})();
+</script></body></html>
